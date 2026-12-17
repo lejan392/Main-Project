@@ -1,0 +1,7 @@
+{
+ "features": 19,
+ "checks": 5,
+ "train": 3800000,
+ "valid": 350000,
+ "test": 350000
+}
