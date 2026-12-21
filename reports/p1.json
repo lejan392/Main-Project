@@ -7,7 +7,7 @@
  "series": 50000,
  "nulls": 0,
  "dups": 0,
- "disc_over": 34.0,
+ "disc_over": 34,
  "zero": 4.461333333333333,
  "stockout": 60.01748888888889,
  "hourly": [
