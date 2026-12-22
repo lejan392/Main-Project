@@ -1,0 +1,33 @@
+{
+ "table": {
+  "Linear Regression": {
+   "Valid WAPE": 33.157447814941406,
+   "Test WAPE": 33.331077575683594,
+   "Test MAE": 0.3976574242115021,
+   "Test RMSE": 0.6683356761932373
+  },
+  "Random Forest": {
+   "Valid WAPE": 32.62810870117171,
+   "Test WAPE": 33.185167182983385,
+   "Test MAE": 0.3959166148538306,
+   "Test RMSE": 0.7176457262450001
+  },
+  "Gradient Boosting": {
+   "Valid WAPE": 32.454770115654306,
+   "Test WAPE": 33.626528310618994,
+   "Test MAE": 0.40118228679147766,
+   "Test RMSE": 0.7642213852704499
+  },
+  "Ensemble (average)": {
+   "Valid WAPE": 32.27623355094925,
+   "Test WAPE": 32.80641032246113,
+   "Test MAE": 0.39139784496956953,
+   "Test RMSE": 0.6940621545589168
+  }
+ },
+ "levels": {
+  "Store, product, day": 32.80641032246113,
+  "Product, day (all stores)": 15.278913206941901,
+  "Store, product, whole test week": 13.867954717289205
+ }
+}
