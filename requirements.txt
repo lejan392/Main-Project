@@ -3,3 +3,5 @@ numpy
 pyarrow
 matplotlib
 jupyter
+scikit-learn
+joblib
